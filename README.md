@@ -1,2 +1,3 @@
-# pro-quiz-platform-rga4
-Automated issue comment bot repository
+# Pro Quiz Platform Rga4
+
+Automated issue comment bot repository.
